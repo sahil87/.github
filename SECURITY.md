@@ -1,21 +1,26 @@
 # Security Policy
 
-This is the default security policy for [@sahil87](https://github.com/sahil87)
-projects — the shll AI coding toolkit (`idea`, `hop`, `fab-kit`, `wt`,
-`run-kit`, `tu`, `shll`) and related repositories. Individual repos may publish
-their own `SECURITY.md`, which takes precedence over this default.
+This is the default security policy for personal repositories under
+[@sahil87](https://github.com/sahil87). Individual repos may publish their own
+`SECURITY.md`, which takes precedence over this default.
+
+> **Note:** HexoKit and the shll AI coding toolkit (`hexokit`, `fab-kit`,
+> `shll-cli`, `gig`, `wt`, `idea`, `tu`, `hop`, and related repositories) have
+> moved to the [@shllai](https://github.com/shllai) organization and are covered
+> by the [shllai security policy](https://github.com/shllai/.github/blob/main/SECURITY.md)
+> instead.
 
 ## Supported Versions
 
-These are actively developed, `go install`/Homebrew-distributed CLIs. Only the
-**latest release** receives security fixes — please update to the latest version
-before reporting an issue.
+Only the **latest release** (or default branch, for unversioned repositories)
+receives security fixes — please update to the latest version before reporting
+an issue.
 
 ## Reporting a Vulnerability
 
 Please report security vulnerabilities **privately**. Do **not** open a public
-issue, pull request, or post in Discord for a suspected vulnerability — public
-disclosure before a fix is available puts users at risk.
+issue or pull request for a suspected vulnerability — public disclosure before a
+fix is available puts users at risk.
 
 Use GitHub's private vulnerability reporting on the affected repository:
 
@@ -28,7 +33,7 @@ privately on this repository instead:
 
 ### What to include
 
-- The affected project and version (e.g. output of `<tool> version`)
+- The affected repository and version or commit
 - A description of the vulnerability and its impact
 - Steps to reproduce, or a proof-of-concept where possible
 - Any suggested remediation, if you have one
